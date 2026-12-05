@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+dataset/
+checkpoints/
+scripts/
+scripts.zip
